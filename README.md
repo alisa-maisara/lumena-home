@@ -57,10 +57,6 @@ Sample logins (all fictional, password `Password@123`): `customer1@example.com`,
 4. In Eclipse, choose File → Import → Existing Projects into Workspace and select this folder. Add Tomcat 11 as the server.
 5. Right-click the project and choose Run As → Run on Server, then open `http://localhost:8080/LumenaHome/`.
 
-## Screenshots
-
-[Add 3-5 images: landing page, payment page, tax invoice, payment history. Use sample data only, with no real names, emails or card numbers.]
-
 ## Known limitations
 
 - Payment is simulated and the card form is for demonstration only
