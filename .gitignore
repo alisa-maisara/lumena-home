@@ -1,0 +1,29 @@
+# Compiled output
+build/
+bin/
+target/
+*.class
+*.war
+
+# Eclipse workspace and server files
+.metadata/
+Servers/
+*.log
+
+# User uploads (may contain personal data)
+src/main/webapp/uploads/documents/*
+src/main/webapp/uploads/logos/*
+!src/main/webapp/uploads/documents/.gitkeep
+!src/main/webapp/uploads/logos/.gitkeep
+src/main/webapp/profile_picture/*
+!src/main/webapp/profile_picture/default_pic.png
+
+# Certificates and secrets
+src/main/webapp/certs/*
+!src/main/webapp/certs/.gitkeep
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
